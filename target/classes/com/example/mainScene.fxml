@@ -23,22 +23,22 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <TextField fx:id="radiusCircleField" layoutX="290.0" layoutY="108.0" prefHeight="40.0" prefWidth="172.0">
+      <TextField fx:id="radiusCircleField" layoutX="290.0" layoutY="112.0" prefHeight="32.0" prefWidth="172.0">
          <font>
-            <Font size="18.0" />
+            <Font size="14.0" />
          </font>
       </TextField>
-      <TextField fx:id="radiusTorusField" layoutX="290.0" layoutY="163.0" prefHeight="40.0" prefWidth="172.0">
+      <TextField fx:id="radiusTorusField" layoutX="290.0" layoutY="167.0" prefHeight="32.0" prefWidth="172.0">
          <font>
-            <Font size="18.0" />
+            <Font size="14.0" />
          </font>
       </TextField>
-      <Button layoutX="484.0" layoutY="108.0" mnemonicParsing="false" onAction="#onClickAboutBtn" prefHeight="40.0" prefWidth="100.0" text="Névjegy">
+      <Button layoutX="484.0" layoutY="112.0" mnemonicParsing="false" onAction="#onClickAboutBtn" prefHeight="32.0" prefWidth="100.0" text="Névjegy">
          <font>
             <Font size="14.0" />
          </font>
       </Button>
-      <Button layoutX="484.0" layoutY="163.0" mnemonicParsing="false" onAction="#onClickExitBtn" prefHeight="40.0" prefWidth="100.0" text="Kilépés">
+      <Button layoutX="484.0" layoutY="167.0" mnemonicParsing="false" onAction="#onClickExitBtn" prefHeight="32.0" prefWidth="100.0" text="Kilépés">
          <font>
             <Font size="14.0" />
          </font>
@@ -53,9 +53,9 @@
             <Font size="18.0" />
          </font>
       </Label>
-      <TextField fx:id="volumeField" layoutX="290.0" layoutY="270.0" prefHeight="40.0" prefWidth="172.0">
+      <TextField fx:id="volumeField" layoutX="290.0" layoutY="274.0" prefHeight="32.0" prefWidth="172.0">
          <font>
-            <Font size="18.0" />
+            <Font size="14.0" />
          </font>
       </TextField>
       <Label alignment="CENTER_RIGHT" layoutX="233.0" layoutY="270.0" prefHeight="40.0" prefWidth="48.0" text="V =" textAlignment="RIGHT" wrapText="true">
@@ -68,7 +68,7 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Button layoutX="290.0" layoutY="216.0" mnemonicParsing="false" onAction="#onClickCalcBtn" prefHeight="40.0" prefWidth="100.0" text="Számít">
+      <Button layoutX="290.0" layoutY="219.0" mnemonicParsing="false" onAction="#onClickCalcBtn" prefHeight="32.0" prefWidth="100.0" text="Számít">
          <font>
             <Font size="14.0" />
          </font>
